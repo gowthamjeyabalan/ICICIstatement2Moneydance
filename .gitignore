@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+publish/
+*.user
+
+# Visual Studio
+.vs/
+*.suo
+*.userprefs
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+
+# Don't commit real bank statements!
+*.xls
+*.xlsx
+*_moneydance.csv
+*_moneydance.txt
