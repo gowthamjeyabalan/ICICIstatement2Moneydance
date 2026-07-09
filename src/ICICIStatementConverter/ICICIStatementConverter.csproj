@@ -8,7 +8,7 @@
     <UseWPF>true</UseWPF>
     <AssemblyName>ICICIStatementConverter</AssemblyName>
     <RootNamespace>ICICIStatementConverter</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>2.0.0</Version>
     <!-- Lets a published single-file exe unpack native bits if ever needed -->
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
   </PropertyGroup>

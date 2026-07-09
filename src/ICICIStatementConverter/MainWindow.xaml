@@ -1,8 +1,8 @@
 <Window x:Class="ICICIStatementConverter.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="ICICI → Moneydance Converter" Height="620" Width="620"
-        MinHeight="560" MinWidth="520"
+        Title="Bank Statement → Moneydance Converter" Height="640" Width="620"
+        MinHeight="580" MinWidth="520"
         WindowStartupLocation="CenterScreen"
         AllowDrop="True"
         Drop="Window_Drop" DragOver="Window_DragOver"
@@ -60,9 +60,9 @@
 
         <!-- Title -->
         <StackPanel Grid.Row="0" Margin="0,0,0,16">
-            <TextBlock Text="ICICI → Moneydance Converter"
+            <TextBlock Text="Bank Statement → Moneydance Converter"
                        FontSize="22" FontWeight="SemiBold"/>
-            <TextBlock Text="Turns a raw ICICI 'Detailed Statement' .xls into a clean file Moneydance can import."
+            <TextBlock Text="Turns a raw ICICI, SBI or HDFC 'Detailed Statement' .xls / .xlsx into a clean file Moneydance can import. The bank is detected automatically."
                        FontSize="12" Foreground="#FF9CA3AF" TextWrapping="Wrap" Margin="0,4,0,0"/>
         </StackPanel>
 
@@ -71,7 +71,7 @@
                 Background="#FF273040" CornerRadius="10"
                 BorderBrush="#FF3B4759" BorderThickness="2">
             <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
-                <TextBlock Text="Drag your ICICI .xls / .xlsx here"
+                <TextBlock Text="Drag your ICICI / SBI / HDFC .xls / .xlsx here"
                            FontSize="15" HorizontalAlignment="Center"/>
                 <TextBlock Text="or" FontSize="12" Foreground="#FF9CA3AF"
                            HorizontalAlignment="Center" Margin="0,6"/>

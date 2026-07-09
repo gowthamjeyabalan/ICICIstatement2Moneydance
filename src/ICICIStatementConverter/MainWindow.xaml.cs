@@ -20,7 +20,7 @@ namespace ICICIStatementConverter
         {
             var dlg = new OpenFileDialog
             {
-                Title = "Select an ICICI statement",
+                Title = "Select a bank statement",
                 Filter = "Excel files (*.xls;*.xlsx)|*.xls;*.xlsx|All files (*.*)|*.*"
             };
             if (dlg.ShowDialog() == true)
@@ -83,6 +83,8 @@ namespace ICICIStatementConverter
             {
                 ConversionResult result = StatementConverter.Convert(_inputPath);
 
+                Log($"Detected: {result.BankName} statement.");
+
                 if (result.TransactionCount == 0)
                 {
                     Log("No transactions were found in that file. Nothing to save.");
@@ -122,6 +124,13 @@ namespace ICICIStatementConverter
                 Log("  • Column mapping: Ignore, Date, Ignore, Ignore,");
                 Log("    Description, Debit Amount, Credit Amount, Balance");
                 Log("  Tip: import into a Test account first to check the result.");
+            }
+            catch (EncryptedFileException ex)
+            {
+                Log("");
+                Log("🔒 " + ex.Message);
+                MessageBox.Show(ex.Message, "Password-protected file",
+                    MessageBoxButton.OK, MessageBoxImage.Information);
             }
             catch (Exception ex)
             {
