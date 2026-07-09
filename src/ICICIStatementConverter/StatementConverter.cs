@@ -288,7 +288,7 @@ namespace ICICIStatementConverter
 
         // ---- helpers ----------------------------------------------------------
 
-        private static int FindIndex(string[] header, Func<string, bool> pred) =>
+        private static int FindIndex(string[] header, Predicate<string> pred) =>
             Array.FindIndex(header, pred);
 
         private static string Cell(string[] row, int idx) =>
